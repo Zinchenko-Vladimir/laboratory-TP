@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная №13. Вариант 8. Система заказов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Лабораторная №13. Вариант 8 · Система заказов</h1>
+    <p>Зинченко Владимир, ИС-25-21 · уровень: средний</p>
+  </header>
+  <main>
+    <section class="panel active">
+      <p class="hint">Структура данных: очередь FIFO (добавление в конец, выдача с начала).</p>
+      <div class="row">
+        <input id="od-num" type="number" placeholder="Номер заказа">
+        <input id="od-desc" placeholder="Описание">
+      </div>
+      <div class="row">
+        <button id="od-add">Принять заказ</button>
+        <button id="od-serve">Выдать первый</button>
+        <button id="od-find">Найти по номеру</button>
+      </div>
+      <p id="od-msg" class="msg"></p>
+      <p id="od-report" class="report"></p>
+      <ol id="od-list" class="queue"></ol>
+    </section>
+
+    <section class="panel active" style="margin-top:16px">
+      <h2>Тесты</h2>
+      <p class="hint">5 сценариев: обычный, пустая структура, дубликат, отсутствующий элемент, граничный случай.</p>
+      <button id="run-tests">Запустить тесты</button>
+      <p id="test-summary" class="msg"></p>
+      <table>
+        <thead><tr><th>Сценарий</th><th>Ожидается</th><th>Получено</th><th>Итог</th></tr></thead>
+        <tbody id="test-table"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

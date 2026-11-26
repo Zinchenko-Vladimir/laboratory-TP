@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная №13. Вариант 17. История браузера</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Лабораторная №13. Вариант 17 · История браузера</h1>
+    <p>Зинченко Владимир, ИС-25-21 · уровень: повышенный</p>
+  </header>
+  <main>
+    <section class="panel active">
+      <p class="hint">Структура данных: два стека back / forward и текущая страница.</p>
+      <div class="row">
+        <input id="br-url" placeholder="URL, например example.com">
+        <button id="br-go">Перейти</button>
+      </div>
+      <div class="row">
+        <button id="br-back">← Назад</button>
+        <button id="br-forward">Вперёд →</button>
+      </div>
+      <p id="br-msg" class="msg"></p>
+      <div class="stacks">
+        <div><h3>Back (стек)</h3><ul id="br-back-list"></ul></div>
+        <div><h3>Текущая</h3><p id="br-current" class="current">—</p></div>
+        <div><h3>Forward (стек)</h3><ul id="br-forward-list"></ul></div>
+      </div>
+    </section>
+
+    <section class="panel active" style="margin-top:16px">
+      <h2>Тесты</h2>
+      <p class="hint">5 сценариев: обычный, пустая структура, дубликат, отсутствующий элемент, граничный случай.</p>
+      <button id="run-tests">Запустить тесты</button>
+      <p id="test-summary" class="msg"></p>
+      <table>
+        <thead><tr><th>Сценарий</th><th>Ожидается</th><th>Получено</th><th>Итог</th></tr></thead>
+        <tbody id="test-table"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

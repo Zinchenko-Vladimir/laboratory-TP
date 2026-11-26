@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лабораторная №13. Вариант 6. Телефонная книга</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Лабораторная №13. Вариант 6 · Телефонная книга</h1>
+    <p>Зинченко Владимир, ИС-25-21 · уровень: базовый</p>
+  </header>
+  <main>
+    <section class="panel active">
+      <p class="hint">Структура данных: словарь (Map) «имя → телефон».</p>
+      <div class="row">
+        <input id="pb-name" placeholder="Имя">
+        <input id="pb-phone" placeholder="Телефон">
+      </div>
+      <div class="row">
+        <button id="pb-add">Добавить</button>
+        <button id="pb-find">Найти</button>
+        <button id="pb-update">Изменить</button>
+        <button id="pb-delete" class="danger">Удалить</button>
+      </div>
+      <p id="pb-msg" class="msg"></p>
+      <table>
+        <thead><tr><th>Имя</th><th>Телефон</th></tr></thead>
+        <tbody id="pb-table"></tbody>
+      </table>
+    </section>
+
+    <section class="panel active" style="margin-top:16px">
+      <h2>Тесты</h2>
+      <p class="hint">5 сценариев: обычный, пустая структура, дубликат, отсутствующий элемент, граничный случай.</p>
+      <button id="run-tests">Запустить тесты</button>
+      <p id="test-summary" class="msg"></p>
+      <table>
+        <thead><tr><th>Сценарий</th><th>Ожидается</th><th>Получено</th><th>Итог</th></tr></thead>
+        <tbody id="test-table"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
